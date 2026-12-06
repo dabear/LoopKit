@@ -433,7 +433,6 @@ public extension SmartwatchManager {
     @MainActor
     func hostDidReceiveURL(_ url: URL) -> Bool { false }
 
-    /// Override this default behaviour if the watch manager needs to complete tasks before being deleted
     func delete() async {
         await smartwatchManagerDelegate?.smartwatchManagerWantsDeletion(self)
     }
